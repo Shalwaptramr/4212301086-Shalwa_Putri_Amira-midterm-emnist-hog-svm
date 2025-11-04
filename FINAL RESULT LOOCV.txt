@@ -1,0 +1,29 @@
+=======================================================
+EMNIST Classification Program Started at Sun Nov  2 17:41:14 2025
+Student Name    : Shalwa Putri Amira
+Student ID      : 4212301086
+Class           : Mechatronics Reguler C
+Log Output      : C:\KULIAH\SMT 5\MACHINE VISION\UTS\PROGRAM UTS\FINAL RESULT LOOCV.txt
+=======================================================
+Loading and sampling balanced data...
+Total final samples: 13000 (26 classes)
+
+[HOG] Extracting features: Orient=9, PPC=(8, 8), CPB=(2, 2)...
+HOG feature dimensions: (13000, 144)
+
+---------- PHASE: FINAL LOOCV EVALUATION ----------
+
+[LOOCV] Starting final evaluation (Kernel=linear, C=1)...
+WARNING: LOOCV on 13000 samples will take a long time!
+
+--- FINAL LOOCV ---
+Total LOOCV computation time: 2.18 hours
+LOOCV Accuracy: 82.06%
+Precision (macro): 82.25%
+F1-Score (macro): 82.10%
+
+[VISUALIZATION] Confusion Matrix saved to: C:\KULIAH\SMT 5\MACHINE VISION\UTS\PROGRAM UTS\Result_confusion_matrix.png
+
+Final LOOCV Accuracy: 82.06%
+
+--- DONE ---
